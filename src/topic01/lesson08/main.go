@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/ddkhugaev/go-stepik-course/src/topic1/lesson8/testmodule"
+	"github.com/ddkhugaev/go-stepik-course/src/topic01/lesson08/testmodule"
 )
 
 func main() {
